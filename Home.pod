@@ -20,7 +20,5 @@ and will allow: -
 =end html
 
 
-![Double Helix Rack and Gear]()
-
 
 
