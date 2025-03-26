@@ -1,4 +1,4 @@
-### CAD::OpenSCAD
+=head3 CAD::OpenSCAD
 
 Welcome to CAD::OpenSCAD Wiki.  this is a set of Perl modules to help create 
 3D Structures.  [OpenSCAD](https://openscad.org/) has its own scripting language
@@ -13,7 +13,14 @@ and will allow: -
 5) Allow further manipulations, visualisation and animation of 
    3D structures created in Perl
 
-![Double Helix Rack and Gear](https://github.com/saiftynet/dummyrepo/raw/main/SCAD/doublehelix%20rack%20and%20gear%20(1).gif?raw=true)
+=begin html
+
+<hr> <img src="https://github.com/saiftynet/dummyrepo/raw/main/SCAD/doublehelix%20rack%20and%20gear%20(1).gif?raw=true">
+
+=end html
+
+
+![Double Helix Rack and Gear]()
 
 
 
