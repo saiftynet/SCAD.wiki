@@ -1,4 +1,4 @@
-=head2 OpenSCAD Built-in methods
+=head3 OpenSCAD Built-in methods
 
 
 
@@ -6,4 +6,4 @@
 
 
 
-=head2 Perl Modules
+=head3 Perl Modules
