@@ -6,7 +6,7 @@ and can do this without Perl.  A lot of Python scripts exist that help OpenSCAD.
 These modules similarly generate OpenSCAD scripts for Perl programmers
 and will allow: -
 
-= over
+=over
 
 =item 1 
 A Perlish Interface for most OpenSCAD Features.
@@ -23,7 +23,7 @@ Replace some features that take a long time in OpenSCAD
 =item 5
 Allow further manipulations, visualisation and animation of 3D structures created in Perl
 
-= back
+=back
 
 =begin html
 
