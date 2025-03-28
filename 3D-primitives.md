@@ -1,3 +1,3 @@
-## OpenSCAD Built-in methods
+### OpenSCAD Built-in methods
 
-## Extras in CAD::OpenSCAD and its modules
+### Extras in CAD::OpenSCAD and its modules
