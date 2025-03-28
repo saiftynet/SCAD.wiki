@@ -6,4 +6,4 @@
 
 
 
-=head3 Perl Modules
+=head3 Extras in CAD::OpenSCAD and associated modules
