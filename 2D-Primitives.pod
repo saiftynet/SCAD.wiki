@@ -10,7 +10,7 @@ a 2D drawing primitive that creates a circle that may be extruded to create othe
 =item 2
 C<square> -I<new element created>
 
-a 2D drawing primitive that creates a rectangle that may be extruded to create other 3D structures. e.g C<< $scad->square("square",[10,10]); >>., Rectangles may be created using the same method, but squares may also be created using C<< $scad->square("square",5); >>
+a 2D drawing primitive that creates a rectangle that may be extruded to create other 3D structures. e.g C<< $scad->square("square",[10,10]); >>. Rectangles may be created using the same method, but squares may also be created using C<< $scad->square("square",5); >>
 
 =item 3
 C<polygon> I<new element created>
