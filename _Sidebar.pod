@@ -1,3 +1,5 @@
 =head1 Contents
 
-L<Home|https://github.com/saiftynet/SCAD/wiki/Home>
+=head3 L<Home|https://github.com/saiftynet/SCAD/wiki/Home>
+
+=head3 L<2D-Primitives|https://github.com/saiftynet/SCAD/wiki/2D-Primitives>
