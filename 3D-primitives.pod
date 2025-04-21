@@ -1,0 +1,35 @@
+=head3 OpenSCAD Built-in methods
+
+=head4 3D Primitives
+
+=over 
+
+=item * C<cube> *new element created*
+  
+Creates a cube element e.g. C<< $scad->cube("bodyBase",[60,20,10],1) >>.
+The first parameter is the name of the element (if the named element
+exists already, it will be over-written). The second parameter is an
+arrayref of three dimensions. The third parameter defines whether the
+element is centered in the origin (a true value here centers the
+element)
+
+=item * C<cylinder> *new element created*
+  
+Creates a cylinder element e.g. C<< $scad->cylinder("wheel",{h=>2,r=>8},1) >>. 
+The first parameter is the name of the element (if the named element
+exists already, it will be over-written).The second parameter is a hashref
+defining radius and height. The third parameter defines whether the
+element is centered on the origin (a true value here centers the element)
+
+=item * C<sphere> *new element created*
+  
+Creates a sphere element e.g. C<< $scad->cylinder("ball",{r=>8}) >>.  The first parameter is the
+name of the element (if the named element exists already, it will be over-written).The second parameter
+is a hashref of defining radius of the sphere.
+
+=back
+
+
+=head4 Extras in CAD::OpenSCAD and associated modules
+
+### Extras in CAD::OpenSCAD and associated modules
