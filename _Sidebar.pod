@@ -1,0 +1,3 @@
+=head1 Contents
+
+L<Home|https://github.com/saiftynet/SCAD/wiki/Home>
